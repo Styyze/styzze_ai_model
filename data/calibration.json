@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "created_at": "2026-06-19T20:14:18.691986+00:00",
+  "dataset": "unidpro_body_measurements calibration set, 6 labeled front/side photo pairs",
+  "strategy": "per-tool per-measurement affine least-squares calibration",
+  "artifact_type": "runtime calibration weights",
+  "tools": {
+    "live": {
+      "measurements": {
+        "height": {
+          "slope": 1.0,
+          "intercept": -0.0,
+          "sample_count": 6,
+          "mae_before_cm": 0.0,
+          "mae_after_cm": 0.0
+        },
+        "arm_length": {
+          "slope": 0.81237758,
+          "intercept": 16.88389665,
+          "sample_count": 6,
+          "mae_before_cm": 7.08,
+          "mae_after_cm": 3.1164
+        },
+        "chest_circumference": {
+          "slope": -0.00328318,
+          "intercept": 93.06795587,
+          "sample_count": 6,
+          "mae_before_cm": 335.1417,
+          "mae_after_cm": 5.9615
+        },
+        "waist": {
+          "slope": -0.02408918,
+          "intercept": 87.52370013,
+          "sample_count": 6,
+          "mae_before_cm": 345.6933,
+          "mae_after_cm": 6.6967
+        },
+        "hip": {
+          "slope": -0.03315293,
+          "intercept": 100.8158394,
+          "sample_count": 6,
+          "mae_before_cm": 355.7,
+          "mae_after_cm": 7.0153
+        },
+        "thigh": {
+          "slope": -0.1885632,
+          "intercept": 61.28418966,
+          "sample_count": 6,
+          "mae_before_cm": 18.5217,
+          "mae_after_cm": 3.9038
+        }
+      },
+      "failures": []
+    },
+    "geometric": {
+      "measurements": {
+        "height": {
+          "slope": 1.0,
+          "intercept": -0.0,
+          "sample_count": 6,
+          "mae_before_cm": 0.0,
+          "mae_after_cm": 0.0
+        },
+        "arm_length": {
+          "slope": 1.11016129,
+          "intercept": 10.83593725,
+          "sample_count": 6,
+          "mae_before_cm": 15.6483,
+          "mae_after_cm": 2.3876
+        },
+        "chest_circumference": {
+          "slope": 0.79606159,
+          "intercept": 3.38210993,
+          "sample_count": 6,
+          "mae_before_cm": 19.235,
+          "mae_after_cm": 2.4901
+        },
+        "waist": {
+          "slope": 0.57137597,
+          "intercept": 12.80784478,
+          "sample_count": 6,
+          "mae_before_cm": 35.5967,
+          "mae_after_cm": 4.4268
+        },
+        "hip": {
+          "slope": 1.39557638,
+          "intercept": -77.53909407,
+          "sample_count": 6,
+          "mae_before_cm": 31.1367,
+          "mae_after_cm": 4.7339
+        },
+        "thigh": {
+          "slope": 0.84578384,
+          "intercept": -3.89714541,
+          "sample_count": 6,
+          "mae_before_cm": 14.545,
+          "mae_after_cm": 2.476
+        },
+        "calf": {
+          "slope": 0.13669727,
+          "intercept": 29.12282452,
+          "sample_count": 6,
+          "mae_before_cm": 9.0467,
+          "mae_after_cm": 2.2123
+        }
+      },
+      "failures": []
+    }
+  }
+}
